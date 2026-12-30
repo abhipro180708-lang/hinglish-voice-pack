@@ -8,3 +8,6 @@ raw_clips/
 *.ogg
 *.webm
 .DS_Store
+android-app/build/
+*.apk
+*.keystore
