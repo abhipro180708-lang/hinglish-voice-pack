@@ -10,4 +10,5 @@ raw_clips/
 .DS_Store
 android-app/build/
 *.apk
+!TextToMyVoice.apk
 *.keystore

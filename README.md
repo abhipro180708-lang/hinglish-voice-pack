@@ -13,13 +13,13 @@ Ye kit aapko **15–25 second** ki apni real voice recording se ek reusable **Vo
 - [`recording_script_hinglish.txt`](recording_script_hinglish.txt) — 3 short scripts (`neutral`, `energetic`, `storytelling`)
 - [`clean_voice_pack.py`](clean_voice_pack.py) — Raw phone/mic audio ko clean, trim aur `-16 LUFS` normalize karne ka script (`ffmpeg` based)
 - [`youtube_voiceover_colab.ipynb`](youtube_voiceover_colab.ipynb) — Ready-to-run Google Colab notebook (Steps 1–5 voiceover generator + **Step 6 Web App & Mobile APK API server**)
-- [`android-app/`](android-app/) — Native Android app source (`Text to My Voice`) — compiled **`TextToMyVoice.apk`** [**Releases**](https://github.com/abhipro180708-lang/hinglish-voice-pack/releases/latest) se download karein!
+- [`android-app/`](android-app/) — Native Android app source (`Text to My Voice`) — compiled [**`TextToMyVoice.apk` (Direct Download)**](https://github.com/abhipro180708-lang/hinglish-voice-pack/raw/main/TextToMyVoice.apk)
 
 ---
 
 ## 📱 Android APK (`TextToMyVoice.apk`) Kaise Use Karein?
 
-1. [Latest Release se `TextToMyVoice.apk` download](https://github.com/abhipro180708-lang/hinglish-voice-pack/releases/download/v1.0.0/TextToMyVoice.apk) karke phone mein install karein.
+1. [**`TextToMyVoice.apk` download**](https://github.com/abhipro180708-lang/hinglish-voice-pack/raw/main/TextToMyVoice.apk) karke phone mein install karein.
 2. **My Real Voice (Colab):**
    - Colab notebook ke **Step 1 → 2 → 3 → 6** run karein.
    - Step 6 se milne wala `https://xxxx.trycloudflare.com` link app mein paste karein aur **Save & Test** dabayein.
