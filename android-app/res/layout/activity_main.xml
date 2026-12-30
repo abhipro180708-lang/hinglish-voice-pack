@@ -147,7 +147,7 @@
                 android:layout_width="match_parent"
                 android:layout_height="46dp"
                 android:background="@drawable/bg_input"
-                android:hint="https://xxxx.trycloudflare.com"
+                android:hint="https://your-name.ngrok-free.app"
                 android:textColorHint="#6B7280"
                 android:textColor="#FFFFFF"
                 android:textSize="13sp"

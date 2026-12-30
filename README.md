@@ -20,10 +20,12 @@ Ye kit aapko **15–25 second** ki apni real voice recording se ek reusable **Vo
 ## 📱 Android APK (`TextToMyVoice.apk`) Kaise Use Karein?
 
 1. [**`TextToMyVoice.apk` download**](https://github.com/abhipro180708-lang/hinglish-voice-pack/raw/main/TextToMyVoice.apk) karke phone mein install karein.
-2. **My Real Voice (Colab):**
-   - Colab notebook ke **Step 1 → 2 → 3 → 6** run karein.
-   - Step 6 se milne wala `https://xxxx.trycloudflare.com` link app mein paste karein aur **Save & Test** dabayein.
-   - Ab seedha app mein Hinglish text likhein → **Generate My Voice** → Play / Save / Share!
+2. **My Real Voice (Colab — Permanent Link):**
+   - Free [ngrok.com](https://dashboard.ngrok.com/) account banayein → **Authtoken** copy karein → **Domains** se 1 free static domain (`your-name.ngrok-free.app`) claim karein.
+   - Colab ke **left sidebar → 🔑 Secrets** mein ye 2 add karein (aur Notebook access ON karein): `NGROK_AUTHTOKEN` aur `NGROK_DOMAIN`.
+   - Colab ke **Step 1 → 2 → 3 → 6** run karein — har baar **wahi same permanent link** milega!
+   - App mein 1 baar paste karein aur **Save & Test** dabayein. Phir seedha text likhein → **Generate My Voice** → Play / Save / Share!
+   - *(Secrets blank chhod dein to automatic temporary `trycloudflare.com` link ban jayega.)*
 3. **Offline Phone TTS (Bonus):** Bina internet/Colab ke phone ki built-in voice se instant text-to-voice test/export karne ke liye **Offline Phone TTS** tab chunein. *(Note: Real cloned voice GPU model `VoxCPM2` par chalti hai, isliye uske liye Colab link zaroori hai.)*
 
 ---

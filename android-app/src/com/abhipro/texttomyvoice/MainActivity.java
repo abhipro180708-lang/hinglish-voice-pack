@@ -281,6 +281,7 @@ public class MainActivity extends Activity {
                 URL url = new URL(baseUrl + "/api/health");
                 conn = (HttpURLConnection) url.openConnection();
                 conn.setRequestMethod("GET");
+                conn.setRequestProperty("ngrok-skip-browser-warning", "true");
                 conn.setConnectTimeout(10000);
                 conn.setReadTimeout(10000);
                 int code = conn.getResponseCode();
@@ -367,6 +368,7 @@ public class MainActivity extends Activity {
                 conn.setConnectTimeout(15000);
                 conn.setReadTimeout(180000);
                 conn.setDoOutput(true);
+                conn.setRequestProperty("ngrok-skip-browser-warning", "true");
                 conn.setRequestProperty("Content-Type", "application/json; charset=UTF-8");
 
                 JSONObject payload = new JSONObject();
