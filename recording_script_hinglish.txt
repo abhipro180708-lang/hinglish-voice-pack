@@ -1,0 +1,46 @@
+====================================================================
+  HINGLISH FAST VOICE PACK — RECORDING SCRIPT (YouTube Voiceover)
+====================================================================
+
+Recording Tips (Record karne se pehle 10 second padh lein):
+- Quiet room mein record karein (fan, AC, TV band).
+- Phone/mic muh se 6–8 inch door aur halke angle par rakhein.
+- Normal YouTube creator energy mein bolein — na zyada slow, na robotic.
+- Har clip ko ALAG file mein record aur save karein.
+- Koi music, clapping ya background noise nahi.
+- Ideal length: 12 se 25 second per clip.
+
+--------------------------------------------------------------------
+1) neutral.wav   (Explainer / Tech / Tutorial videos ke liye)
+--------------------------------------------------------------------
+Read naturally (clear aur calm tone):
+
+"दोस्तों, आज के इस video में हम step by step समझेंगे कि AI tools का सही इस्तेमाल कैसे किया जाए। बहुत से लोग शुरू में गलती करते हैं, लेकिन सही workflow के साथ आप अपना time बचा सकते हैं और बेहतर results पा सकते हैं। चलिए बिना किसी देरी के शुरू करते हैं!"
+
+(Roman reading guide:
+Dosto, aaj ke is video mein hum step by step samjhenge ki AI tools ka sahi istemaal kaise kiya jaaye. Bahut se log shuru mein galti karte hain, lekin sahi workflow ke saath aap apna time bacha sakte hain aur behtar results pa sakte hain. Chaliye bina kisi deri ke shuru karte hain!)
+
+--------------------------------------------------------------------
+2) energetic.wav   (Hook / Intro / Shorts / Hype moments ke liye)
+--------------------------------------------------------------------
+Read with excitement (strong aur engaging energy):
+
+"क्या आपने कभी सोचा है कि सिर्फ एक simple trick आपकी पूरी productivity double कर सकती है? जी हाँ, आज जो secret feature मैं आपको दिखाने वाला हूँ, उसे जानकर आप सच में हैरान रह जाएंगे! तो video को end तक ज़रूर देखिए!"
+
+(Roman reading guide:
+Kya aapne kabhi socha hai ki sirf ek simple trick aapki poori productivity double kar sakti hai? Ji haan, aaj jo secret feature main aapko dikhane wala hoon, use jaankar aap sach mein hairaan reh jaayenge! To video ko end tak zaroor dekhiye!)
+
+--------------------------------------------------------------------
+3) storytelling.wav   (Facts / Documentary / Story videos ke liye)
+--------------------------------------------------------------------
+Read calmly with slight emotion & pauses:
+
+"साल दो हज़ार दस की बात है, जब एक छोटे से शहर में एक लड़के ने अपने पुराने laptop पर एक ऐसा idea सोचा, जिसे पहले किसी ने serious नहीं लिया था। लेकिन धीरे-धीरे मेहनत और patience ने उसकी पूरी कहानी ही बदल दी।"
+
+(Roman reading guide:
+Saal do hazaar das ki baat hai, jab ek chhote se shehar mein ek ladke ne apne purane laptop par ek aisa idea socha, jise pehle kisi ne serious nahi liya tha. Lekin dheere-dheere mehnat aur patience ne uski poori kahaani hi badal di.)
+
+--------------------------------------------------------------------
+TIP:
+- Agar aap sirf 1 clip banana chahte hain, to pehle "neutral.wav" record karein — wahi kaafi hai!
+- "Ultimate Cloning" mode use karte waqt UPAR diya gaya exact transcript copy-paste karein (jo word aapne bola wahi text hona chahiye).

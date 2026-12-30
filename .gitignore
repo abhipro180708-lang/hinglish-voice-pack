@@ -1,0 +1,10 @@
+__pycache__/
+*.pyc
+voice_pack/
+raw_clips/
+*.wav
+*.mp3
+*.m4a
+*.ogg
+*.webm
+.DS_Store
